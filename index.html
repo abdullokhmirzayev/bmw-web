@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW</title>
+  <!-- Style Link -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- Fontawsome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+    integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico">
+</head>
+
+<body>
+
+  <div class="loader-wrapper">
+    <span class="loader"></span>
+  </div>
+
+  <!-- Header Start -->
+  <header>
+    <div id="navbar">
+      <img src="./img/bmw-icon.png" alt="BMW icon">
+
+      <nav role="navigation" class="desktop-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Models</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Burger button -->
+      <!-- fa-xmark || fa-bars || active -->
+      <div class="mobile-menu-wrapper">
+        <button class="mobile-btn" id="burger-menu">
+          <i class="fa-solid fa-bars" id="menu-icon"></i>
+        </button>
+
+        <ul class="mobile-nav" id="mobile-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Models</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="content">
+      <h1>Welcome To <span class="primary-text"> BMW </span> Showroom</h1>
+      <p>Explore premium cars built for comfort, speed, and style</p>
+      <div class="btn__group">
+        <button class="button arrow">Read more</button>
+        <button class="button phone" data-modal>Contact Us</button>
+      </div>
+    </div>
+  </header>
+  <!-- Header End -->
+
+  <main>
+    <!-- About Section Start -->
+    <section id="about">
+      <div class="container">
+        <div class="title">
+          <h2>BMW History</h2>
+          <p>More than 100 years of automotive innovation</p>
+        </div>
+        <div class="tabcontainer">
+          <div class="tabheader">
+            <div class="tabheader__items">
+              <div class="tabheader__item tabheader__item_active">BMW M5</div>
+              <div class="tabheader__item">BMW X5</div>
+              <div class="tabheader__item">BMW i8</div>
+              <div class="tabheader__item">BMW 7S</div>
+              <div class="tabheader__item">BMW M4</div>
+
+            </div>
+          </div>
+
+          <div class="tab_content">
+            <div>
+              <p> <b>BMW M5</b> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur, quibusdam saepe
+                natus
+                numquam dolorum aliquam ducimus molestias tenetur? Quaerat, atque blanditiis. Debitis
+                voluptatem
+                sequi quibusdam nihil eveniet obcaecati soluta rem.</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat nesciunt aspernatur earum
+                sequi
+                consequatur, quasi iste quod nam esse adipisci neque commodi voluptate deserunt architecto
+                rerum. Blanditiis labore sed sapiente.</p>
+            </div>
+            <img src="./img/m5-tab.png" alt="BMW M5">
+          </div>
+
+          <div class="tab_content">
+            <div>
+              <p><b>BMW X5</b> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur, quibusdam saepe
+                natus
+                numquam dolorum aliquam ducimus molestias tenetur? Quaerat, atque blanditiis. Debitis
+                voluptatem
+                sequi quibusdam nihil eveniet obcaecati soluta rem.</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat nesciunt aspernatur earum
+                sequi
+                consequatur, quasi iste quod nam esse adipisci neque commodi voluptate deserunt architecto
+                rerum. Blanditiis labore sed sapiente.</p>
+            </div>
+            <img src="./img/BMW_X5.png" alt="BMW X5">
+          </div>
+
+          <div class="tab_content">
+            <div>
+              <p> <b>BMW i8</b> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur, quibusdam saepe
+                natus
+                numquam dolorum aliquam ducimus molestias tenetur? Quaerat, atque blanditiis. Debitis
+                voluptatem
+                sequi quibusdam nihil eveniet obcaecati soluta rem.</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat nesciunt aspernatur earum
+                sequi
+                consequatur, quasi iste quod nam esse adipisci neque commodi voluptate deserunt architecto
+                rerum. Blanditiis labore sed sapiente.</p>
+            </div>
+            <img src="./img/BMW_i8.png" alt="BMW i8">
+          </div>
+
+          <div class="tab_content">
+            <div>
+              <p><b>BMW 7 Series</b> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur, quibusdam
+                saepe
+                natus
+                numquam dolorum aliquam ducimus molestias tenetur? Quaerat, atque blanditiis. Debitis
+                voluptatem
+                sequi quibusdam nihil eveniet obcaecati soluta rem.</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat nesciunt aspernatur earum
+                sequi
+                consequatur, quasi iste quod nam esse adipisci neque commodi voluptate deserunt architecto
+                rerum. Blanditiis labore sed sapiente.</p>
+            </div>
+            <img src="./img/BMW_7_Series.png" alt="BMW 7 Series">
+          </div>
+
+          <div class="tab_content">
+            <div>
+              <p><b>BMW M4</b> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur, quibusdam saepe
+                natus
+                numquam dolorum aliquam ducimus molestias tenetur? Quaerat, atque blanditiis. Debitis
+                voluptatem
+                sequi quibusdam nihil eveniet obcaecati soluta rem.</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat nesciunt aspernatur earum
+                sequi
+                consequatur, quasi iste quod nam esse adipisci neque commodi voluptate deserunt architecto
+                rerum. Blanditiis labore sed sapiente.</p>
+            </div>
+            <img src="./img/BMW_M4.png" alt="BMW M4">
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Offers Section Start -->
+    <section id="offers">
+      <div class="container">
+        <div class="title">
+          <h2>BMW Performance Deals</h2>
+          <p>Special offers on high-performance BMW cars</p>
+
+        </div>
+
+        <div class="offers-items">
+          <div>
+            <img src="./img/BMW_M5_Com-white.png" alt="BMW M5">
+            <div>
+              <h3>BMW M5 Competition</h3>
+              <p>High-performance sedan with extreme power and luxury comfort.</p>
+              <p><del>$120,000</del> <span class="primary-text">$98,000</span></p>
+            </div>
+          </div>
+
+          <div>
+            <img src="./img/BMW_M4_Coupe.png" alt="BMW M4">
+            <div>
+              <h3>BMW M4 Coupe</h3>
+              <p>Sporty design combined with aggressive performance and speed.</p>
+              <p><del>$95,000</del> <span class="primary-text">$78,500</span></p>
+            </div>
+          </div>
+
+          <div>
+            <img src="./img/BMW_X5_M.png" alt="BMW X5 M">
+            <div>
+              <h3>BMW X5 M</h3>
+              <p>Luxury SUV with powerful engine and advanced driving technology.</p>
+              <p><del>$110,000</del> <span class="primary-text">$92,000</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Offers Section End -->
+
+    <!-- Menu Section Start -->
+    <section id="menu">
+      <div class="container">
+        <div class="title">
+          <h2>BMW Models</h2>
+          <p>Discover performance, luxury, and innovation</p>
+        </div>
+
+        <div class="menu-items">
+
+          <div class="menu-items-left">
+
+            <!-- <div class="menu-item">
+              <div class="menu-img">
+                <img src="./img/BMW_M5_Com.png" alt="BMW M5">
+              </div>
+              <div>
+                <h3>BMW M5 <span class="primary-text">from $98,000</span></h3>
+                <p>High-performance sedan with twin-turbo V8 engine.</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-img">
+                <img src="./img/BMW_M4.png" alt="BMW M4">
+              </div>
+              <div>
+                <h3>BMW M4 <span class="primary-text">from $78,500</span></h3>
+                <p>Aggressive design with track-level performance.</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-img">
+                <img src="./img/BMW_X5.png" alt="BMW X5">
+              </div>
+              <div>
+                <h3>BMW X5 <span class="primary-text">from $65,000</span></h3>
+                <p>Luxury SUV with advanced driving technologies.</p>
+              </div>
+            </div> -->
+
+          </div>
+
+          <div class="menu-items-right">
+
+            <!-- <div class="menu-item">
+              <div class="menu-img">
+                <img src="./img/BMW_i8.png" alt="BMW i8">
+              </div>
+              <div>
+                <h3>BMW i8 <span class="primary-text">Hybrid</span></h3>
+                <p>Futuristic hybrid sports car.</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-img">
+                <img src="./img/BMW_7_Series.png" alt="BMW 7 Series">
+              </div>
+              <div>
+                <h3>BMW 7 Series <span class="primary-text">Luxury</span></h3>
+                <p>Ultimate comfort and executive design.</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-img">
+                <img src="./img/BMW_X7.png" alt="BMW X7">
+              </div>
+              <div>
+                <h3>BMW X7 <span class="primary-text">Premium SUV</span></h3>
+                <p>Spacious, powerful, and elegant.</p>
+              </div>
+            </div> -->
+
+          </div>
+
+        </div>
+
+
+        <div class="btn__group">
+          <button class="button arrow">View All Models</button>
+          <button class="button phone" data-modal>Book a Test Drive</button>
+        </div>
+
+      </div>
+    </section>
+    <!-- Menu Section End -->
+
+    <!-- Daytime section start-->
+    <section id="daytime">
+      <div class="container">
+        <div class="daytime-items">
+
+          <div class="daytime-item">
+            <img src="./img/speedIcon.png" alt="Top Speed">
+            <h3>Top Speed</h3>
+            <p>0-60 mph in 3.2 sec</p>
+          </div>
+
+          <div class="daytime-item">
+            <img src="./img/enginerIcon.png" alt="Engine">
+            <h3>Engine</h3>
+            <p>4.4L Twin-Turbo V8</p>
+          </div>
+
+          <div class="daytime-item">
+            <img src="./img/fuel.png" alt="Fuel">
+            <h3>Fuel Economy</h3>
+            <p>21 MPG City / 30 MPG Hwy</p>
+          </div>
+
+          <div class="daytime-item">
+            <img src="./img/safety.png" alt="Safety">
+            <h3>Safety</h3>
+            <p>5-Star Crash Rating</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- Daytime section end-->
+
+    <!-- Gallery Section Start -->
+    <section id="gallery">
+      <div class="container">
+        <div class="offer__slider">
+          <div class="offer__slider-counter">
+            <div class="offer__slider-prev">
+              <img src="icons/left.svg" alt="prev" />
+            </div>
+            <span id="current">03</span>
+            /
+            <span id="total">05</span>
+            <div class="offer__slider-next">
+              <img src="icons/right.svg" alt="next" />
+            </div>
+          </div>
+
+          <div class="offer__slider-wrapper">
+            <div class="offer__slide-inner">
+              <div class="offer__slide">
+                <img src="./img/bg-bmw.jpg" alt="bmw">
+              </div>
+              <div class="offer__slide">
+                <img src="./img/bg-daytime.jpg" alt="bmw">
+              </div>
+              <div class="offer__slide">
+                <img src="./img/gallery-bmw1.jpg" alt="bmw">
+              </div>
+              <div class="offer__slide">
+                <img src="./img/gallery-bmw4.jpg" alt="bmw"> -->
+              </div>
+              <div class="offer__slide">
+                <img src="./img/gallery-bmw3.jpg" alt="bmw">
+              </div>
+              <div class="offer__slide">
+                <img src="./img/gallery-bmw2.jpg" alt="bmw">
+              </div>
+            </div>
+            <div class="offer__slide_description">
+              <h2>BMW Cars Collection</h2>
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae obcaecati ea maxime esse suscipit at
+                veritatis corporis, est dicta repellat cupiditate. Cupiditate corrupti illum, necessitatibus saepe non
+                ab placeat fugiat?
+              </p>
+              <p class="paragraf">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae obcaecati ea maxime esse suscipit at
+                veritatis corporis, est dicta repellat cupiditate. Cupiditate corrupti illum, necessitatibus saepe non
+                ab placeat fugiat?
+              </p>
+              <button class="btn btn-third" data-modal><a href="#">CONTACT</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gallary Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-content">
+          <div class="contact-info">
+            <div>
+              <h3>ADDRESS</h3>
+              <p><i class="fa-solid fa-location-dot"></i> Hosary Mosque, 6 October, Egypt</p>
+              <p><i class="fa-solid fa-phone"></i> Phone: 123456789</p>
+              <p><i class="fa-regular fa-envelope"></i> support@bmw.com</p>
+            </div>
+            <div>
+              <h3>WORKING HOURS</h3>
+              <p>8:00 am to 11:00 pm on Weekdays</p>
+              <p>11:00 am to 1:00 Am on Weekends</p>
+            </div>
+          </div>
+          <div class="promotion__timer">
+            <h1 class="title">Coming soon</h1>
+            <div class="timer">
+              <div class="timer__block">
+                <span id="days">99</span>
+                day
+              </div>
+              <div class="timer__block">
+                <span id="hours">09</span>
+                hours
+              </div>
+              <div class="timer__block">
+                <span id="minutes">99</span>
+                minutes
+              </div>
+              <div class="timer__block">
+                <span id="seconds">09</span>
+                seconds
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section End -->
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <p>Copyright &copy; 2026 All rights reserved | made by <b> <a href="https://t.me/abdulloh_io" target="_blank">
+          @abdulloh_io</a> </b></p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal">
+    <div class="modal__dialog">
+      <div class="modal__content">
+        <form action="#" modal-form>
+          <div class="modal__close" data-modal-close>&times;</div>
+          <div class="modal__title">
+            Contact Us!
+          </div>
+          <input required placeholder="Full Name" name="name" type="text" class="modal__input" id="fullName" />
+          <input required placeholder="Phone Number" name="phone" type="phone" class="modal__input" id="phoneNumber" />
+          <button class="btn btn-third">Contact Us</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
